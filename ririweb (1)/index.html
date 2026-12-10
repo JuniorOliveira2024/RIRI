@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11101a">
+  <meta name="description" content="Uma viagem pelas memórias de amizade de Riri e Junior — e pelas palavras que o coração guardou." />
+  <title>Riri & Junior — Uma história que merece ser contada</title>
+  <link rel="icon" href="assets/icons/heart.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/finishing.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  <canvas id="starlight" aria-hidden="true"></canvas>
+
+  <section class="opening" id="opening" aria-label="Introdução cinematográfica">
+    <div class="opening-grain"></div>
+    <div class="opening-glow opening-glow--one"></div>
+    <div class="opening-glow opening-glow--two"></div>
+    <div class="opening-content">
+      <p class="eyebrow opening-eyebrow">Uma história guardada no tempo</p>
+      <div class="opening-heart" aria-hidden="true">♡</div>
+      <p class="opening-line" id="openingLine" aria-live="polite">Algumas pessoas entram na nossa vida por acaso...</p>
+      <p class="opening-dedication" id="openingDedication">Riri, esta história é para ti. <span aria-hidden="true">♥</span></p>
+      <button class="button button--light opening-enter" id="enterStory" type="button" hidden>Descobre a nossa história <span aria-hidden="true">↗</span></button>
+      <button class="opening-skip" id="skipOpening" type="button">Saltar introdução</button>
+    </div>
+    <span class="opening-bottom-note">Com carinho, Junior</span>
+  </section>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Riri e Junior — início">
+      <span class="wordmark-mark" aria-hidden="true">R<span>&</span>J</span>
+      <span class="wordmark-caption">uma história de amizade</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#origem">A origem</a>
+      <a href="#memorias">Memórias</a>
+      <a href="#cartas">Cartas</a>
+      <a href="#declaracao">O que sinto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button sound-button" id="soundToggle" type="button" aria-label="Ativar música de fundo opcional" aria-pressed="false" disabled><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sound-label">Som</span></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <img class="hero-image" src="assets/images/img_0449.jpg" alt="Riri e Junior lado a lado, num momento tranquilo ao ar livre" fetchpriority="high">
+      <div class="hero-vignette"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> Uma amizade. Uma vida de memórias.</p>
+        <h1 id="heroTitle">Riri <span class="ampersand">&</span> Junior</h1>
+        <p class="hero-subtitle" id="heroSubtitle">Uma amizade que começou na escola, atravessou o tempo e guardou sentimentos que merecem ser contados.</p>
+        <div class="hero-actions">
+          <a class="button button--light" href="#origem">A nossa história <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#declaracao">Há algo que quero contar-te <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-side-note">Uma carta em forma de caminho <span>sem pressa</span></div>
+      <div class="hero-bottom"><span>Desliza devagar</span><span class="scroll-mark" aria-hidden="true"></span><span>01 — 07</span></div>
+    </section>
+
+    <section class="quote-opening section-pad" aria-label="Uma frase sobre a nossa história">
+      <p class="quote-mark" aria-hidden="true">“</p>
+      <p class="feature-quote" id="heroQuote">Há histórias que começam com uma amizade e, sem percebermos, tornam-se muito maiores dentro do nosso coração.</p>
+      <span class="quote-attribution">— uma verdade que demorei a dizer</span>
+    </section>
+
+    <section class="chapter chapter-origin section-pad" id="origem" aria-labelledby="originTitle">
+      <div class="chapter-number reveal"><span>01</span><i></i><span>Quando tudo começou</span></div>
+      <div class="origin-layout">
+        <div class="origin-copy reveal">
+          <p class="eyebrow">Uma história que começou antes destas palavras</p>
+          <h2 id="originTitle">Foi na escola que os nossos caminhos <em>se cruzaram...</em></h2>
+          <p>Quem diria que duas pessoas que se conheceram nos tempos da escola continuariam a fazer parte da vida uma da outra até hoje?</p>
+          <p>Naquela altura, talvez fosse apenas uma amizade, algumas conversas, brincadeiras e momentos que pareciam simples.</p>
+          <p>Mas o tempo passou e algumas pessoas continuaram a ocupar um lugar especial na nossa história.</p>
+          <a class="underlined-link" href="#linha-tempo">Continua a viagem <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="polaroid polaroid--school reveal">
+          <div class="polaroid-image"><img src="assets/images/img_0420.jpg" alt="Um grupo de estudantes reunido numa recordação dos tempos de escola" loading="lazy"></div>
+          <figcaption><span>As páginas de onde tudo começou</span><small>uma memória de grupo</small></figcaption>
+          <span class="tape" aria-hidden="true"></span>
+        </figure>
+      </div>
+      <div class="origin-strip reveal" aria-label="Mais fotografias das recordações">
+        <figure><img src="assets/images/img-20230626-wa0013.jpg" alt="Riri num momento especial, sob as luzes do palco" loading="lazy"><figcaption>Um momento especial</figcaption></figure>
+        <figure><img src="assets/images/img-20230627-wa0049.jpg" alt="Riri a celebrar uma conquista" loading="lazy"><figcaption>Uma conquista para recordar</figcaption></figure>
+        <p>Há momentos que ficam connosco<br><em>sem precisarem de grandes palavras.</em></p>
+      </div>
+    </section>
+
+    <section class="chapter timeline-section section-pad" id="linha-tempo" aria-labelledby="timelineTitle">
+      <div class="chapter-number reveal"><span>02</span><i></i><span>A amizade que resistiu ao tempo</span></div>
+      <div class="section-heading reveal">
+        <p class="eyebrow">O tempo passou. A amizade ficou.</p>
+        <h2 id="timelineTitle">Pequenos momentos.<br><em>Uma ligação que permanece.</em></h2>
+        <p class="section-intro">Nem todas as pessoas que conhecemos permanecem. Mas algumas conseguem transformar uma simples amizade numa ligação que o tempo não apaga.</p>
+      </div>
+      <div class="timeline" id="timeline" aria-label="Linha temporal das memórias"></div>
+      <div class="timeline-footnote"><span class="tiny-star" aria-hidden="true">✳</span> Uma linha do tempo feita de lembranças, não de datas perfeitas.</div>
+    </section>
+
+    <section class="admiration section-pad" id="admiracao" aria-labelledby="admirationTitle">
+      <div class="admiration-image-wrap"><img src="assets/images/350656062_597384599127506_7925165476162807934_n.jpg" alt="Retrato de Riri" loading="lazy"></div>
+      <div class="admiration-content">
+        <div class="chapter-number chapter-number--light reveal"><span>03</span><i></i><span>O que admiro em ti</span></div>
+        <p class="eyebrow reveal">Riri, sabes o que vejo em ti?</p>
+        <h2 class="reveal" id="admirationTitle">Há tanto em ti<br><em>que merece ser celebrado.</em></h2>
+        <p class="admiration-hint reveal">Toca em cada envelope. O cartão vira-se e revela uma mensagem para ti.</p>
+        <div class="admiration-cards" id="admirationCards"></div>
+      </div>
+      <span class="admiration-watermark" aria-hidden="true">R</span>
+    </section>
+
+    <section class="chapter confession-section section-pad" id="declaracao" aria-labelledby="confessionTitle">
+      <div class="confession-orbit confession-orbit--one" aria-hidden="true"></div><div class="confession-orbit confession-orbit--two" aria-hidden="true"></div>
+      <div class="chapter-number chapter-number--light reveal"><span>04</span><i></i><span>Palavras guardadas no coração</span></div>
+      <div class="confession-copy">
+        <p class="eyebrow reveal">Sem pressa. Sem obrigação. Só com verdade.</p>
+        <h2 class="reveal" id="confessionTitle">Existe algo que talvez<br><em>ainda não saibas...</em></h2>
+        <button class="button button--light confession-button reveal" id="revealConfession" type="button" aria-expanded="false">Abrir a carta <span aria-hidden="true">↓</span></button>
+        <div class="confession-letter" id="confessionLetter" hidden>
+          <p>Durante munte tempo, buh foi e bh eh kel amiga kim partilha momentos, conversas e sorrisos.</p>
+          <p>Mas tm um sena cuh passar de tempo tipo ncomeca ta percebe k kel kin t xint pbh ca t cabe soment na palavra amizade.</p>
+          <p>Nca sabe exatamente na que momento kela contice mas nca ta raoende nunca de kela e nem kih tmpo nha coração começa t odjau de um forma diferente.</p>
+          <p>So nsb que npassa t admirau mas inda do kih normal tp bh fc mas especial kih bh fc t afetan e nfc t xint buh flt pa pocus czs e a preocupa cuh bh e a desejau kih td dia bu st dreto e bh tm motivo de sta feliz td dia.</p>
+          <p class="confession-emphasis">kretxeu na verdade djm flau el canto bes mih eh txeu dd na bh mih ncreutxeu dbh mih eh xonadão na bh ki nem buh c t imagina soh de st cuh bh e buh perto ntm um felicidade do mundo ki nem imaginas.</p>
+          <p>Nca creh que apenas kes palavras lih mudan kel ki nuh construi teh lih nem cuh xint cuh obrigação a algun cz de acordo kl kim t xint nta considerau td pamih na nha vida.</p>
+          <p>Somente ncreh ser mas sim sincero cuh bh pmd bh eh txeu especial pamih buh merece sabih o quanto bh eh importante pamih. tbom kretxeu te amo dd na bh djh sb kualeh dnox t spera algun cz assim em relação dbh mas coh preocupa nst lih pa kel cuh precisa.</p>
+          <p class="confession-signature">Mih eh buh midjor amigo, mas nha coração kreutxeu. <span aria-hidden="true">♥</span></p>
+        </div>
+      </div>
+      <div class="confession-caption"><span>01</span><span>Uma amizade verdadeira.<br>Um sentimento que cresceu em silêncio.</span></div>
+    </section>
+
+    <section class="chapter video-section section-pad" id="filme" aria-labelledby="videoTitle">
+      <p class="film-interlude reveal">Um interlúdio em filme · um instante guardado</p>
+      <div class="video-heading reveal">
+        <p class="eyebrow">Uma pequena lembrança em movimento</p>
+        <h2 id="videoTitle">Há sorrisos que até<br><em>o tempo sabe guardar.</em></h2>
+      </div>
+      <figure class="film-frame reveal">
+        <div class="film-perforation film-perforation--top" aria-hidden="true"></div>
+        <video id="memoryVideo" controls playsinline preload="metadata" poster="assets/images/video-poster.jpg" aria-label="Vídeo de uma recordação de Riri">
+          <source src="assets/videos/memoria.mp4" type="video/mp4">
+          O teu navegador não consegue reproduzir este vídeo.
+        </video>
+        <figcaption><span>Um sorriso, uma luz de fim de dia, um momento só teu.</span><span class="film-duration">12 segundos · com som</span></figcaption>
+        <div class="film-perforation film-perforation--bottom" aria-hidden="true"></div>
+      </figure>
+      <p class="video-note">O vídeo tem som próprio. A música ambiente, se adicionada, pode ser ligada ou desligada à parte.</p>
+    </section>
+
+    <section class="chapter gallery-section section-pad" id="memorias" aria-labelledby="galleryTitle">
+      <div class="chapter-number reveal"><span>05</span><i></i><span>As nossas memórias</span></div>
+      <div class="gallery-heading reveal">
+        <div><p class="eyebrow">Momentos reais. A nossa história.</p><h2 id="galleryTitle">Cada fotografia guarda<br><em>um pedacinho da nossa história.</em></h2></div>
+        <p>Não é preciso que todos os momentos sejam perfeitos. Basta que sejam verdadeiros.</p>
+      </div>
+      <div class="album-filters" id="albumFilters" aria-label="Filtrar fotografias por álbum"></div>
+      <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+      <p class="gallery-footnote">As fotografias desta página vieram das memórias que Junior escolheu partilhar.</p>
+    </section>
+
+    <section class="letters-section section-pad" id="cartas" aria-labelledby="lettersTitle">
+      <div class="letters-backdrop" aria-hidden="true"></div>
+      <div class="chapter-number chapter-number--light reveal"><span>06</span><i></i><span>Cartas que nunca tive coragem de escrever</span></div>
+      <div class="letters-heading reveal">
+        <p class="eyebrow">Cada envelope guarda uma parte da verdade</p>
+        <h2 id="lettersTitle">Palavras que esperaram<br><em>pelo momento certo.</em></h2>
+        <p>Escolhe uma carta e abre-a quando te apetecer. Não há pressa.</p>
+      </div>
+      <div class="envelope-grid" id="letterGrid"></div>
+    </section>
+
+    <section class="little-joy section-pad" id="carinho" aria-labelledby="joyTitle">
+      <div class="chapter-number reveal"><span>07</span><i></i><span>Um pedacinho de felicidade</span></div>
+      <div class="joy-copy reveal">
+        <p class="eyebrow">Um pedacinho de felicidade, só porque sim</p>
+        <h2 id="joyTitle">Se hoje precisares,<br><em>há um sorriso à tua espera.</em></h2>
+        <p id="surpriseMessage" class="surprise-message" aria-live="polite">Escolhe uma surpresa. O carinho não precisa de uma ocasião especial.</p>
+        <div class="joy-actions">
+          <button class="button button--dark" id="hugButton" type="button">Receber um abraço <span aria-hidden="true">♡</span></button>
+          <button class="button button--outline-dark" id="surpriseButton" type="button">Uma mensagem surpresa <span aria-hidden="true">✳</span></button>
+        </div>
+      </div>
+      <div class="joy-garden" id="joyGarden" aria-hidden="true"><span class="garden-moon">☾</span><span class="garden-flower flower-one">✿</span><span class="garden-flower flower-two">✿</span><span class="garden-flower flower-three">✿</span><span class="garden-star star-one">✦</span><span class="garden-star star-two">✧</span><span class="garden-stem"></span></div>
+    </section>
+
+    <section class="finale" id="finale" aria-labelledby="finalTitle">
+      <div class="finale-photo"><img src="assets/images/img_0445.jpg" alt="Riri e Junior lado a lado, numa recordação partilhada" loading="lazy"></div>
+      <div class="finale-shade"></div>
+      <div class="finale-content">
+        <p class="eyebrow">A última página desta carta</p>
+        <h2 id="finalTitle" class="finale-name">Riri...</h2>
+        <div class="finale-lines" id="finaleLines">
+          <p>Conhecemo-nos na escola.</p><p>Crescemos com uma amizade.</p><p>Partilhámos momentos que o tempo não apagou.</p><p>Continuamos amigos até hoje.</p>
+          <p class="finale-pause">Mas existe uma coisa que ainda não te tinha contado...</p>
+          <p class="finale-confession">Eu estou apaixonado por ti.</p>
+        </div>
+        <div class="finale-letter">
+          <p>Não sei o que o futuro reserva para nós. Não sei se algum dia vais olhar para mim da mesma maneira que eu olho para ti.</p>
+          <p>Mas não queria continuar a guardar este sentimento sem que soubesses.</p>
+          <p>A nossa amizade é importante para mim, a tua felicidade também. Não espero uma resposta perfeita nem quero que sintas pressão.</p>
+          <p>Só queria que soubesses que, entre tantas pessoas que a vida me permitiu conhecer, tu tornaste-te alguém verdadeiramente especial.</p>
+          <p>Obrigado por fazeres parte da minha história.</p>
+          <p>Com carinho, admiração e muito amor...</p>
+          <p class="final-signature" id="finalSignature">dbuh kretxeu kih ta amau juh</p>
+        </div>
+        <a href="#top" class="return-link">Voltar ao início <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="finale-stars" aria-hidden="true"><span>♥</span><span>✦</span><span>♡</span><span>✧</span><span>♥</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-mark" href="#top">R<span>&</span>J</a><p>Feito com carinho, admiração e muito amor.</p></footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visualização de memória em ecrã completo">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Imagem anterior">‹</button>
+    <div class="lightbox-stage" id="lightboxStage"></div>
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Imagem seguinte">›</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </dialog>
+
+  <dialog class="letter-dialog" id="letterDialog">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar">×</button>
+    <span class="letter-dialog-flower" aria-hidden="true">✿</span>
+    <p class="eyebrow">Uma carta para Riri</p>
+    <h2 id="letterDialogTitle"></h2>
+    <div id="letterDialogBody" class="letter-dialog-body"></div>
+    <span class="signature">Com carinho, Junior</span>
+  </dialog>
+
+  <dialog class="admin-dialog" id="adminDialog" aria-labelledby="adminTitle">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar">×</button>
+    <div class="admin-shell">
+      <div class="admin-heading"><p class="eyebrow">Só para quem guarda estas memórias</p><h2 id="adminTitle">Editar esta história</h2><p>As alterações são guardadas neste navegador.</p></div>
+      <form id="adminLogin" class="admin-login">
+        <label for="adminPin" id="pinPrompt">Introduz a palavra-passe</label>
+        <input id="adminPin" type="password" autocomplete="current-password" required minlength="4" placeholder="Pelo menos 4 caracteres">
+        <div id="pinConfirmWrap" hidden><label for="adminPinConfirm">Confirma a palavra-passe</label><input id="adminPinConfirm" type="password" autocomplete="new-password" minlength="4" placeholder="Repete a palavra-passe"></div>
+        <p class="admin-security-note">Nota: num site estático, esta palavra-passe é apenas um bloqueio local de conveniência — não protege os ficheiros de quem tenha acesso ao site ou ao navegador.</p>
+        <button class="button button--dark" type="submit" id="adminLoginButton">Entrar</button>
+        <p class="admin-error" id="adminError" role="alert"></p>
+      </form>
+      <div class="admin-editor" id="adminEditor" hidden>
+        <div class="admin-toolbar"><p>As tuas alterações ficam neste dispositivo.</p><button class="text-link" type="button" id="lockAdmin">Bloquear área</button></div>
+        <details class="admin-group" open><summary>Textos e capa</summary><div id="adminTexts" class="admin-fields"></div><label class="admin-label" for="coverSelect">Fotografia de capa</label><select id="coverSelect"></select><div class="admin-audio"><label class="admin-label" for="audioUpload">Música ambiente opcional (independente do vídeo)</label><input id="audioUpload" type="file" accept="audio/*"><button class="text-link" id="removeAudio" type="button">Remover música</button></div></details>
+        <details class="admin-group"><summary>Fotografias, vídeos e álbuns</summary><label class="admin-label" for="mediaUpload">Adicionar fotografias ou vídeos (JPG, PNG, WebP, MP4 ou WebM; máximo 15 MB por ficheiro)</label><input id="mediaUpload" type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" multiple><div class="admin-inline"><button class="button button--outline-dark button--small" id="addAlbum" type="button">Criar álbum</button><span id="uploadStatus" class="upload-status" aria-live="polite"></span></div><div id="adminGallery" class="admin-gallery-list"></div></details>
+        <details class="admin-group"><summary>Linha temporal</summary><div id="adminTimeline" class="admin-record-list"></div><button class="button button--outline-dark button--small" id="addMoment" type="button">+ Adicionar momento</button></details>
+        <details class="admin-group"><summary>Cartas e mensagens</summary><div id="adminLetters" class="admin-record-list"></div><button class="button button--outline-dark button--small" id="addLetter" type="button">+ Criar carta</button><div class="admin-subgroup"><h3>O que admiro em ti</h3><div id="adminAdmiration" class="admin-record-list"></div><h3>Mensagens surpresa</h3><div id="adminComfort" class="admin-record-list"></div></div></details>
+        <details class="admin-group"><summary>Organizar capítulos</summary><p class="admin-copy-note">Usa as setas para alterar a ordem desta viagem. A declaração final permanece no fim.</p><div id="adminChapterOrder" class="admin-record-list"></div></details>
+        <details class="admin-group"><summary>Cópia de segurança</summary><p class="admin-copy-note">Exporta um ficheiro JSON com as alterações, fotografias e vídeos que adicionaste. Guarda-o num local seguro; importar esse ficheiro substitui os conteúdos guardados neste navegador. As fotografias originais incluídas no site não são repetidas no ficheiro de cópia.</p><div class="admin-inline"><button class="button button--dark button--small" id="exportBackup" type="button">Descarregar cópia</button><label class="button button--outline-dark button--small import-label" for="importBackup">Restaurar cópia</label><input class="visually-hidden" id="importBackup" type="file" accept="application/json,.json"></div><p class="backup-status" id="backupStatus" aria-live="polite"></p></details>
+        <p class="admin-storage-note">Os dados ficam no armazenamento local do navegador. Não sincronizam entre dispositivos; limpar os dados do navegador pode apagá-los. A versão estática do GitHub Pages não oferece contas, autenticação real ou armazenamento partilhado.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
