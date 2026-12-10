@@ -1,0 +1,48 @@
+.hero-image{translate:0 var(--hero-parallax,0px);scale:1.07}
+.admiration-card{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.letters-backdrop:after{content:"";position:absolute;inset:12% 5% 12% auto;width:min(30%,370px);background:linear-gradient(90deg,#191720aa,#19172055),url("../images/img_0447.jpg") center/cover no-repeat;opacity:.2;mix-blend-mode:screen;mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.film-interlude{max-width:var(--page);margin:0 auto 18px;color:#987985;font-size:8px;letter-spacing:.18em;text-transform:uppercase}
+.little-joy>.chapter-number{grid-column:1/-1;width:100%;margin:0 0 -45px}
+.admin-record-heading button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:680px){.letters-backdrop:after{inset:14% 0 14% auto;width:43%;opacity:.13}.little-joy>.chapter-number{margin:0 0 -10px}.film-interlude{margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.hero-image{--hero-parallax:0px}}
+
+.admin-order-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 12px;border:1px solid #e0d6d8;background:#fff;font:16px var(--serif)}
+.admin-order-controls{display:flex;gap:7px}
+.admin-order-controls .button{min-width:38px;padding:7px}
+.admin-order-controls .button:disabled{opacity:.35;cursor:not-allowed}
+
+.admiration-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.admiration-card{display:block;min-height:0;height:174px;padding:0;border:0;background:transparent;perspective:1000px;overflow:visible;transform:none!important}
+.admiration-card:hover,.admiration-card.is-open{border-color:transparent;background:transparent}
+.admiration-card-inner{position:relative;display:block;width:100%;height:100%;min-height:174px;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.78,.25,1)}
+.admiration-card.is-open .admiration-card-inner{transform:rotateY(180deg)}
+.admiration-card:not(.is-open):hover .admiration-card-inner{transform:translateY(-5px) rotateZ(-1deg)}
+.admiration-card.is-open:hover .admiration-card-inner{transform:rotateY(180deg) translateY(-3px)}
+.admiration-card-front,.admiration-card-back{position:absolute;inset:0;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:15px 12px;border:1px solid #d7b7c282;background:linear-gradient(145deg,#ffffff13,#ffffff06);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.admiration-card-front:before{content:"";position:absolute;inset:0;background:linear-gradient(34deg,transparent 49.3%,#d8b6c34c 50%,transparent 50.8%),linear-gradient(-34deg,transparent 49.3%,#d8b6c34c 50%,transparent 50.8%);pointer-events:none}
+.admiration-card-front>*{position:relative;z-index:1}
+.admiration-card .card-number{position:absolute;top:10px;left:12px;color:#e6c8d2;font:12px var(--serif)}
+.admiration-card .card-envelope-mark{color:#e4bdca;font:29px/1 var(--serif)}
+.admiration-card .card-face{display:block!important;max-width:18ch;margin:0;color:#fff;font:15px/1.35 var(--serif);text-align:center}
+.admiration-card .card-opening-label{margin-top:3px;color:#ffffffa3;font:7px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.admiration-card-back{transform:rotateY(180deg);background:linear-gradient(145deg,#433346,#292333);border-color:#d8b3c26b;text-align:center}
+.admiration-card .card-back-label{max-width:18ch;color:#e5bdca;font:9px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.admiration-card .card-reveal,.admiration-card.is-open .card-reveal{display:block!important;max-width:25ch;color:#fff4f7;font:12px/1.6 var(--serif);text-align:center}
+@media(max-width:900px){.admiration-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.admiration-card,.admiration-card-inner{height:164px;min-height:164px}}
+@media(max-width:680px){.admiration-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.admiration-card,.admiration-card-inner{height:158px;min-height:158px}.admiration-card .card-reveal,.admiration-card.is-open .card-reveal{font-size:11px}.admiration-card .card-face{font-size:14px}}
+
+/* Imagens abertas: maximizar a área visual sem cortar a fotografia, com legenda no rodapé. */
+.lightbox[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100vw;height:100dvh;max-width:none;max-height:none;box-sizing:border-box;margin:0;padding:clamp(58px,7vh,82px) clamp(42px,5vw,76px) clamp(24px,4vh,44px);overflow:hidden}
+.lightbox[open] .lightbox-stage{flex:1 1 auto;width:100%;height:auto;min-height:0;display:grid;place-items:center}
+.lightbox[open] .lightbox-stage img,.lightbox[open] .lightbox-stage video{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+.lightbox[open] .lightbox-caption{flex:0 0 auto;max-width:min(90vw,70ch);margin:0;padding:0 8px 2px;font-size:clamp(15px,2.1vh,21px);line-height:1.35;text-align:center}
+@media(max-width:680px){.lightbox[open]{gap:8px;padding:58px 38px max(18px,env(safe-area-inset-bottom))}.lightbox[open] .lightbox-caption{font-size:clamp(14px,2vh,18px)}.lightbox-arrow{z-index:2}}
+
+/* A mensagem da face interior só se torna visível ao abrir o envelope. */
+.admiration-card-back{visibility:hidden;transition:visibility 0s linear .36s}
+.admiration-card.is-open .admiration-card-back{visibility:visible;transition-delay:0s}
+/* Respeita a proporção original das fotografias abertas, sem as cortar. */
+.lightbox[open] .lightbox-stage img,.lightbox[open] .lightbox-stage video{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+
+#confessionLetter[hidden]{display:none!important}
